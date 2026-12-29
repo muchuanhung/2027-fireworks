@@ -4,7 +4,7 @@
 
 👉 https://muchuanhung.github.io/2027-fireworks/
 
-![遊戲畫面：按住蓄力、煙火炸開時角色登場、倒數後的 2027、做好的漫畫賀卡](docs/gameplay.jpg)
+[![遊戲畫面：按住蓄力、放開施放三發煙火，倒數 3、2、1 後炸成 2027](docs/demo/demo.gif)](https://muchuanhung.github.io/2027-fireworks/)
 
 單一 HTML 檔，沒有相依套件；場景、煙火、音效與配樂都由瀏覽器即時產生，四位角色是用 Canva AI 產生的插畫。
 
