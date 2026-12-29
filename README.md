@@ -12,3 +12,7 @@
 
 - **字型：** `index.html` 內嵌 [Noto Sans TC](https://fonts.google.com/noto/specimen/Noto+Sans+TC) Black（900），只保留頁面用到的字；其他字由 Google Fonts 載入。© 2014-2021 Adobe，保留字型名稱「Source」，採用 SIL Open Font License 1.1，授權全文在 [licenses/NotoSansTC-OFL.txt](licenses/NotoSansTC-OFL.txt)。
 - **角色插畫：** 用 Canva AI 產生，再去背和調整。
+
+## 授權
+
+© 2026 muchuanhung。保留所有權利：未經同意，請勿改用、重製或散布本作品的程式碼與設計。內嵌字型不在此限，依上述 SIL Open Font License 1.1 授權。
