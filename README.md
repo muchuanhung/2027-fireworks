@@ -4,4 +4,11 @@
 
 👉 https://muchuanhung.github.io/2027-fireworks/
 
+![遊戲畫面：按住蓄力、煙火炸開時角色登場、倒數後的 2027、做好的漫畫賀卡](docs/gameplay.jpg)
+
 單一 HTML 檔，沒有相依套件；場景、煙火、音效與配樂都由瀏覽器即時產生，四位角色是用 Canva AI 產生的插畫。
+
+## 字型與素材
+
+- **字型：** `index.html` 內嵌 [Noto Sans TC](https://fonts.google.com/noto/specimen/Noto+Sans+TC) Black（900），只保留頁面用到的字；其他字由 Google Fonts 載入。© 2014-2021 Adobe，保留字型名稱「Source」，採用 SIL Open Font License 1.1，授權全文在 [licenses/NotoSansTC-OFL.txt](licenses/NotoSansTC-OFL.txt)。
+- **角色插畫：** 用 Canva AI 產生，再去背和調整。
