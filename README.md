@@ -4,6 +4,10 @@
 
 👉 https://muchuanhung.github.io/2027-fireworks/
 
+手機掃描就能玩：
+
+<img src="docs/qrcode.png" width="180" alt="轟！2027 的 QR code，掃描後開啟 https://muchuanhung.github.io/2027-fireworks/">
+
 [![遊戲畫面：按住蓄力、放開施放三發煙火，倒數 3、2、1 後炸成 2027](docs/demo/demo.gif)](https://muchuanhung.github.io/2027-fireworks/)
 
 單一 HTML 檔，沒有相依套件；場景、煙火、音效與配樂都由瀏覽器即時產生，四位角色是用 Canva AI 產生的插畫。
