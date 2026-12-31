@@ -12,7 +12,7 @@
 
 [![遊戲畫面：按住蓄力、放開施放三發煙火，倒數 3、2、1 後炸成 2027](docs/demo/demo.gif)](https://muchuanhung.github.io/2027-fireworks/)
 
-> **角色聲明：** 角色不是本作品原創，來自 **酷狗幫（COOLDOGGY）**，作者是 CHILL KINGDOM（[@chill__kingdom](https://www.instagram.com/chill__kingdom/)）。這是愛好者做的非商用作品，不是官方作品，和作者沒有合作關係。角色的權利屬於原作者。
+> **角色聲明：** 角色不是本作品原創，來自 **酷狗幫（COOLDOGGY）**，作者是 CHILL KINGDOM（`@chill__kingdom`）。這是愛好者做的非商用作品，不是官方作品，和作者沒有合作關係。角色的權利屬於原作者。
 
 ## 作品特色
 

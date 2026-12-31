@@ -12,7 +12,7 @@ Scan to play on your phone:
 
 [![Gameplay: hold to charge, let go to fire three shots, then a 3, 2, 1 countdown bursts into 2027](docs/demo/demo.gif)](https://muchuanhung.github.io/2027-fireworks/)
 
-> **About the characters:** The characters are not original to this project. They come from **COOLDOGGY (酷狗幫)** by CHILL KINGDOM ([@chill__kingdom](https://www.instagram.com/chill__kingdom/)). This is a non-commercial work made by a fan. It is not official and is not affiliated with the artist. All rights to the characters belong to the artist.
+> **About the characters:** The characters are not original to this project. They come from **COOLDOGGY (酷狗幫)** by CHILL KINGDOM (`@chill__kingdom`). This is a non-commercial work made by a fan. It is not official and is not affiliated with the artist. All rights to the characters belong to the artist.
 
 ## Features
 
